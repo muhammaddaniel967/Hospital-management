@@ -1,0 +1,62 @@
+[
+    {
+        "id": 1,
+        "doctor_name": "Dr. Sarah Johnson",
+        "gender": "Female",
+        "qualification": "MD, MBBS",
+        "specialty": "Cardiology",
+        "designation": "Senior Consultant",
+        "phone": "+1-555-0101",
+        "email": "sarah.johnson@medhospital.com",
+        "day_off": "Sunday",
+        "status": "Active"
+    },
+    {
+        "id": 2,
+        "doctor_name": "Dr. Michael Chen",
+        "gender": "Male",
+        "qualification": "MD, PhD",
+        "specialty": "Surgery",
+        "designation": "Chief Surgeon",
+        "phone": "+1-555-0102",
+        "email": "michael.chen@medhospital.com",
+        "day_off": "Saturday",
+        "status": "Active"
+    },
+    {
+        "id": 3,
+        "doctor_name": "Dr. Emily Rodriguez",
+        "gender": "Female",
+        "qualification": "MD, MBBS",
+        "specialty": "Pediatrics",
+        "designation": "Pediatrician",
+        "phone": "+1-555-0103",
+        "email": "emily.rodriguez@medhospital.com",
+        "day_off": "Friday",
+        "status": "Active"
+    },
+    {
+        "id": 4,
+        "doctor_name": "Dr. James Wilson",
+        "gender": "Male",
+        "qualification": "MD, MBBS",
+        "specialty": "Neurology",
+        "designation": "Neurologist",
+        "phone": "+1-555-0104",
+        "email": "james.wilson@medhospital.com",
+        "day_off": "Monday",
+        "status": "On Leave"
+    },
+    {
+        "id": 5,
+        "doctor_name": "Dr. Lisa Anderson",
+        "gender": "Female",
+        "qualification": "MD, MBBS, DNB",
+        "specialty": "Dermatology",
+        "designation": "Dermatologist",
+        "phone": "+1-555-0105",
+        "email": "lisa.anderson@medhospital.com",
+        "day_off": "Tuesday",
+        "status": "Active"
+    }
+]

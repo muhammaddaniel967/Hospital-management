@@ -1,0 +1,133 @@
+/**
+ * Click Fix CSS - Ensures all buttons/cards are clickable
+ * This file fixes z-index, pointer-events, and overlay issues
+ */
+
+/* ============================================
+   GLOBAL CLICK FIXES
+   ============================================ */
+
+/* Ensure all interactive elements are clickable */
+button,
+a,
+[data-action],
+[data-module],
+.pharmacy-card,
+.pharmacy-module-card,
+.btn,
+.btn-action,
+.btn-add,
+.btn-save,
+.btn-cancel,
+.btn-dispense,
+.btn-view,
+.btn-edit,
+.btn-delete {
+    cursor: pointer !important;
+    pointer-events: auto !important;
+    position: relative !important;
+    z-index: 10 !important;
+    user-select: none;
+    -webkit-user-select: none;
+}
+
+/* Remove pointer-events blocking from pseudo-elements */
+*::before,
+*::after {
+    pointer-events: none !important;
+}
+
+/* Ensure cards are always clickable */
+.pharmacy-card,
+.pharmacy-module-card {
+    cursor: pointer !important;
+    pointer-events: auto !important;
+    position: relative !important;
+    z-index: 10 !important;
+    isolation: isolate;
+}
+
+/* Child elements should not block clicks on cards */
+.pharmacy-card *,
+.pharmacy-module-card * {
+    pointer-events: none !important;
+}
+
+/* But buttons inside cards should be clickable */
+.pharmacy-card button,
+.pharmacy-module-card button,
+.pharmacy-card [data-action],
+.pharmacy-module-card [data-action] {
+    pointer-events: auto !important;
+    z-index: 11 !important;
+}
+
+/* Fix overlay blocking issues */
+.pharmacy-panel-overlay {
+    pointer-events: none !important;
+}
+
+.pharmacy-panel-overlay.active {
+    pointer-events: auto !important;
+}
+
+/* Ensure modal is always on top and clickable */
+.modal {
+    z-index: 20000 !important;
+    pointer-events: none !important;
+}
+
+.modal.active {
+    pointer-events: auto !important;
+}
+
+.modal-content {
+    pointer-events: auto !important;
+    z-index: 20001 !important;
+    position: relative;
+}
+
+/* Fix any container blocking clicks */
+.pharmacy-container,
+.pharmacy-modules-grid {
+    pointer-events: auto !important;
+    position: relative;
+    z-index: 1;
+}
+
+/* Ensure table actions are clickable */
+.medicine-table .btn-action,
+.dispense-table .btn-dispense {
+    pointer-events: auto !important;
+    cursor: pointer !important;
+    z-index: 15 !important;
+    position: relative;
+}
+
+/* Hover states for better UX */
+.pharmacy-card:hover,
+.pharmacy-module-card:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-lg);
+}
+
+button:hover,
+.btn:hover,
+[data-action]:hover {
+    opacity: 0.9;
+    transform: translateY(-1px);
+}
+
+button:active,
+.btn:active,
+[data-action]:active {
+    transform: translateY(0);
+}
+
+/* Disabled state */
+button:disabled,
+.btn:disabled {
+    cursor: not-allowed !important;
+    opacity: 0.5;
+    pointer-events: none !important;
+}
